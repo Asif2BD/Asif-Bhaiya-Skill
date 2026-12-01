@@ -9,6 +9,7 @@ The maintainer's entries credit [M Asif Rahman](https://ar.bd).
 
 ## Unreleased
 
+- Listed on ProSkills: the README badge points to the [ProSkills listing](https://proskills.md/skills/communication/asif-bhaiya-skill), and the install steps include downloading it from there. ([#14](https://github.com/Asif2BD/Asif-Bhaiya-Skill/pull/14) by [M Asif Rahman](https://ar.bd))
 - Team examples use real roles: Afshana Apu (CMO), Srabony Apu (QA Lead), Rafin Bhai (Product and Support Lead), plus a new test for Srabony Apu (27 tests). ([#12](https://github.com/Asif2BD/Asif-Bhaiya-Skill/pull/12) by [M Asif Rahman](https://ar.bd))
 - README shows platforms as a compact row of logos, and each platform's install steps fold away until opened. ([#10](https://github.com/Asif2BD/Asif-Bhaiya-Skill/pull/10) by [M Asif Rahman](https://ar.bd))
 

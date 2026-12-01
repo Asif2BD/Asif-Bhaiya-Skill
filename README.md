@@ -1,7 +1,7 @@
 # Asif Bhaiya Skill
 
 [![Version](https://img.shields.io/badge/version-1.0.0-brightgreen.svg)](CHANGELOG.md)
-[![ProSkills](https://img.shields.io/badge/ProSkills-md-blueviolet)](https://proskills.md)
+[![ProSkills](https://img.shields.io/badge/ProSkills-md-blueviolet)](https://proskills.md/skills/communication/asif-bhaiya-skill)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 **Bring Bangladeshi manners to your AI agent.**
@@ -89,6 +89,13 @@ So if they want it right, they have to type my name by hand: *"Asif Bhaiya, here
 ## Install
 
 সবার জন্য (for everyone): open your AI below.
+
+<details>
+<summary><b>ProSkills</b> (one-click download)</summary>
+
+Open the [Asif Bhaiya Skill on ProSkills](https://proskills.md/skills/communication/asif-bhaiya-skill) and press **Get Skill** to download `SKILL.md`. Then add it to your AI the way your platform below shows.
+
+</details>
 
 <details>
 <summary><b>Claude</b> (web and desktop)</summary>
