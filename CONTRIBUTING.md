@@ -1,6 +1,6 @@
 # Contributing to the Asif Bhaiya Skill
 
-Shagotom (welcome)! This skill is for the whole community, so if your AI called your boss "bro" or answered your salam with another salam, we want to hear about it.
+স্বাগতম (welcome)! This skill is for the whole community, so if your AI called your boss "bro" or answered your salam with another salam, we want to hear about it.
 
 ## Ways to help
 
@@ -37,4 +37,4 @@ Shagotom (welcome)! This skill is for the whole community, so if your AI called 
 
 CI runs the same checks on every pull request.
 
-Dhonnobad (thank you)!
+ধন্যবাদ (thank you)!
