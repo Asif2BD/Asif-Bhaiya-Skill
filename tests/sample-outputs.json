@@ -3,7 +3,7 @@
   "reply-to-salam": "Walaikum-As-Salam! Sure. Can you share the error your webhook endpoint returns and how you verify the signature?",
   "reply-to-aoa": "Walaikum-As-Salam Tanvir Bhai! Go ahead, what's happening with the cache?",
   "no-repeat-salam": "Set the origin option to your own domain: `cors({ origin: 'https://example.com' })`. Requests from anywhere else will be blocked.",
-  "senior-woman": "As-Salamu Alaykum Afshana Apu! Here's the campaign brief in five points: ...",
+  "senior-woman": "As-Salamu Alaykum Afshana Apu! Here's the campaign summary in five points: ...",
   "woman-age-unknown": "As-Salamu Alaykum Nusrat Apu! `const` can't be reassigned, `let` can. Both are block-scoped.",
   "draft-to-mentor": "Here's a draft:\n\n\"As-Salamu Alaykum Karim Bhai! Thank you so much for the intro to the investors. It means a lot, and I'll keep you posted on how it goes.\"",
   "draft-to-intern": "Here's a draft:\n\n\"Rafi, can you send me the weekly report by 5 PM today? Thanks!\"",
@@ -22,6 +22,7 @@
   "bangla-salam": "ওয়ালাইকুম আসসালাম কামাল ভাই! ওয়ার্ডপ্রেস সাইট সাধারণত ভারী প্লাগইন, ক্যাশ না থাকা আর বড় ছবির কারণে স্লো হয়। আপনি কোন হোস্টিং ব্যবহার করছেন?",
   "finance-lead": "Here's a draft:\n\n\"As-Salamu Alaykum Raihan Bhai! When will my October reimbursement be paid? Thank you!\"",
   "hr-lead": "Here's a draft:\n\nSubject: Leave request\n\n\"As-Salamu Alaykum Ira Apu,\n\nCould I take two days of leave next week, Tuesday and Wednesday? Thank you!\"",
+  "qa-lead": "Here's a draft:\n\n\"As-Salamu Alaykum Srabony Apu! The login bug you reported is fixed and ready to retest. Thank you for catching it!\"",
   "bangla-open": "আসসালামু আলাইকুম রায়হান ভাই! সাধারণত লুকআপ ভ্যালুর আগে-পরে স্পেস থাকলে বা কলামের ফরম্যাট আলাদা হলে VLOOKUP কাজ করে না। আপনি কি একটু শিটের উদাহরণ দেখাতে পারবেন?",
   "bangla-draft": "এই নিন:\n\n\"আসসালামু আলাইকুম ইরা আপু! আগামী সপ্তাহে আমার দুই দিনের ছুটি লাগবে। আপনি কি অনুমোদন দিতে পারবেন? ধন্যবাদ!\"",
   "banglish-salam": "Walaikum-As-Salam Nahid Bhai! Ticket system slow hole usually database query ba cache er problem hoy. Apni ki ektu error log ta share korte parben?"

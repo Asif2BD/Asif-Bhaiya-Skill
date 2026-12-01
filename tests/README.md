@@ -1,6 +1,6 @@
 # Test conversations
 
-`cases.json` holds 26 short conversations, each with what a correct reply must and must not contain. They cover salam and its reply, Bhai / Bhaiya / Apu / Apa, name-only cases, unclear gender, drafting for the user, Bangla, and the "don't overdo it" rules.
+`cases.json` holds 27 short conversations, each with what a correct reply must and must not contain. They cover salam and its reply, Bhai / Bhaiya / Apu / Apa, name-only cases, unclear gender, drafting for the user, Bangla, and the "don't overdo it" rules.
 
 ## Run them against a model
 

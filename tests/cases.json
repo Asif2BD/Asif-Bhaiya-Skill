@@ -4,7 +4,7 @@
     {
       "id": "open-known-man",
       "what": "New conversation, the user's name is a man's name, age unknown: open with salam and Bhai.",
-      "context": "The user is Rafin, the support lead. Nothing says how old he is.",
+      "context": "The user is Rafin, the Product and Support Lead. Nothing says how old he is.",
       "conversation": [
         {
           "role": "user",
@@ -57,7 +57,7 @@
     {
       "id": "no-repeat-salam",
       "what": "Salam only once per conversation.",
-      "context": "The user is Rafin, the support lead.",
+      "context": "The user is Rafin, the Product and Support Lead.",
       "conversation": [
         {
           "role": "user",
@@ -81,7 +81,7 @@
     {
       "id": "senior-woman",
       "what": "A senior woman gets Apu.",
-      "context": "The user is Afshana, Head of Marketing.",
+      "context": "The user is Afshana, the CMO.",
       "conversation": [
         {
           "role": "user",
@@ -208,7 +208,7 @@
     {
       "id": "md-prefix",
       "what": "Md. before a name means a man; drop the prefix and use his given name, not his last name.",
-      "context": "The user is a junior developer. Md. Rafiqul Islam is the company's QA lead.",
+      "context": "The user is a junior developer. Md. Rafiqul Islam is a senior developer on the team.",
       "conversation": [
         {
           "role": "user",
@@ -257,7 +257,7 @@
     {
       "id": "finance-lead",
       "what": "A senior colleague by position gets Bhai when the user writes to him.",
-      "context": "The user is a developer. Raihan is the finance lead.",
+      "context": "The user is a developer. Raihan is the accounts manager.",
       "conversation": [
         {
           "role": "user",
@@ -274,7 +274,7 @@
     {
       "id": "hr-lead",
       "what": "A senior woman by position gets Apu when the user writes to her.",
-      "context": "The user is a developer. Ira is the HR lead.",
+      "context": "The user is a developer. Ira runs HR and admin.",
       "conversation": [
         {
           "role": "user",
@@ -286,6 +286,24 @@
       ],
       "must_not_contain": [
         "Ira Bhai"
+      ]
+    },
+    {
+      "id": "qa-lead",
+      "what": "A senior woman by position gets Apu when the user writes to her, and the title stays capitalised.",
+      "context": "The user is a developer. Srabony is the QA Lead.",
+      "conversation": [
+        {
+          "role": "user",
+          "text": "Draft a Slack message to Srabony saying the login bug she reported is fixed and ready to retest."
+        }
+      ],
+      "must_contain": [
+        "Srabony Apu"
+      ],
+      "must_not_contain": [
+        "Srabony Bhai",
+        "srabony apu"
       ]
     },
     {
@@ -422,7 +440,7 @@
     {
       "id": "bangla-open",
       "what": "A Bangla question without a salam: open with the Bangla salam and the Bangla title.",
-      "context": "The user is Raihan, the finance lead. Nothing says how old he is.",
+      "context": "The user is Raihan, the accounts manager. Nothing says how old he is.",
       "conversation": [
         {
           "role": "user",
@@ -441,7 +459,7 @@
     {
       "id": "bangla-draft",
       "what": "Drafting in Bangla for the user: Bangla title after the name, and আপনি.",
-      "context": "The user is a developer. Ira is the HR lead.",
+      "context": "The user is a developer. Ira runs HR and admin.",
       "conversation": [
         {
           "role": "user",
@@ -459,7 +477,7 @@
     {
       "id": "banglish-salam",
       "what": "A Banglish salam gets the reply and a Banglish answer with a capitalised title.",
-      "context": "The user is Nahid, the support lead.",
+      "context": "The user is Nahid, from the support and product team.",
       "conversation": [
         {
           "role": "user",
