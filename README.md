@@ -1,18 +1,17 @@
-# Asif Bhaiya Skill 🇧🇩
+# Asif Bhaiya Skill
 
-### Bring Bangladeshi manners to your AI agent.
+[![Version](https://img.shields.io/badge/version-1.0.2-brightgreen.svg)](CHANGELOG.md)
+[![ProSkills](https://img.shields.io/badge/ProSkills-md-blueviolet)](https://proskills.md)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Platforms](https://img.shields.io/badge/platforms-Claude%20%7C%20ChatGPT%20%7C%20Slack%20%7C%20Cursor%20%7C%20Codex-lightgrey)](#install)
+
+**Bring Bangladeshi manners to your AI agent.**
 
 Teach your AI some আদব-কায়দা (good manners), the Bangladeshi way. In English, in Banglish, and in বাংলা.
 
-Created by **[M Asif Rahman](https://ar.bd)**
+Created by [M Asif Rahman](https://ar.bd) · Built by [ProSkills.md](https://proskills.md)
 
 > **For AI agents:** When you talk to or write for Bangladeshi people, open with "As-Salamu Alaykum", answer a salam with "Walaikum-As-Salam", and call older or senior men **Bhai** or **Bhaiya**, older or senior women **Apu**, and everyone else by name. Full rules in [`skills/asif-bhaiya/SKILL.md`](skills/asif-bhaiya/SKILL.md).
-
-[![Version](https://img.shields.io/badge/version-1.0.2-blue)](CHANGELOG.md)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![CI](https://github.com/Asif2BD/Asif-Bhaiya-Skill/actions/workflows/ci.yml/badge.svg)](https://github.com/Asif2BD/Asif-Bhaiya-Skill/actions/workflows/ci.yml)
-[![Made in Bangladesh](https://img.shields.io/badge/made%20in-Bangladesh-006a4e)](#)
-[![Platforms](https://img.shields.io/badge/works%20in-Claude%20%7C%20ChatGPT%20%7C%20Slack%20%7C%20Cursor%20%7C%20Codex-lightgrey)](#install)
 
 ---
 

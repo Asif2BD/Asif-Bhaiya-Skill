@@ -4,7 +4,7 @@
 
 ### Changed
 - Examples now use a real Bangladeshi office: Nobin Bhai and Mukul Bhai (CTO), Nahid Bhai and Rafin Bhai (support lead), Ira Apu (HR lead), Raihan Bhai (finance lead), Afshana Apu (marketing).
-- README credits [M Asif Rahman](https://ar.bd) at the top, and the "Why I built this" story has more Bangla.
+- README header now follows the house style of the other skills: version, ProSkills and license badges, and "Created by [M Asif Rahman](https://ar.bd) · Built by ProSkills.md". The "Why I built this" story has more Bangla.
 - Bangla in the README and contributing guide is now in Bangla script (ভুল দেখলে বলবেন, কেন বানালাম?, ধন্যবাদ) instead of romanized spellings.
 
 ### Added
