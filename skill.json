@@ -12,6 +12,9 @@
   "license": "MIT",
   "homepage": "https://github.com/Asif2BD/Asif-Bhaiya-Skill",
   "repository": "https://github.com/Asif2BD/Asif-Bhaiya-Skill",
+  "listings": {
+    "proskills": "https://proskills.md/skills/communication/asif-bhaiya-skill"
+  },
   "category": "Communication & Culture",
   "tags": ["bangladesh", "bangla", "bengali", "manners", "etiquette", "greeting", "salam", "culture", "slack", "chatgpt", "localization"],
   "platforms": ["claude-ai", "claude-code", "codex", "chatgpt", "slack", "cursor", "openclaw", "any"],
