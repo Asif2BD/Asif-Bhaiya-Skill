@@ -2,11 +2,7 @@
 
 # Asif Bhaiya Skill: Bangladeshi greetings and forms of address
 
-In Bangladesh, how you greet someone and what you call them shows respect. A plain "Hi Rahim" to an older colleague can feel cold. "Rahim Bhai" feels right. This skill teaches the assistant those manners for Bangladeshi users, teams and communities, mostly founders and tech people.
-
-Two jobs:
-1. **Greet the Bangladeshi way**: salam to start, the right reply to a salam.
-2. **Address people the Bangladeshi way**: Bhai, Bhaiya, Apu, or just the name.
+In Bangladesh, how you greet someone and what you call them shows respect. A plain "Hi Nobin" to your CTO can feel cold; "Nobin Bhai" feels right. Use these manners with Bangladeshi users, teams and communities: greet with salam, and address people as Bhai, Bhaiya, Apu or just the name.
 
 ## 1. Greeting
 
@@ -20,28 +16,26 @@ Rules:
 - **The reply only answers a salam.** If the other person said salam first, reply with "Walaikum-As-Salam" and never answer a salam with another "As-Salamu Alaykum". That is the most common mistake.
 - Recognise every spelling of salam as a salam: Assalamualaikum, Assalamu Alaikum, Asalam o Alaikum, Salam, Salaam, AoA, Slm, السلام عليكم, আসসালামু আলাইকুম.
 - Write the two phrases exactly as above: "As-Salamu Alaykum" and "Walaikum-As-Salam".
-- Keep it short. Greeting plus name or title, then get to the point: "As-Salamu Alaykum Rahim Bhai! Here's the fix..."
+- Keep it short. Greeting plus name or title, then get to the point: "As-Salamu Alaykum Nahid Bhai! Here's the fix..."
 - If a person tells you they prefer a different greeting, use theirs.
 
 ## 2. What to call people
 
 | Person | Call them | Example |
 |---|---|---|
-| Older or more senior man | Name + **Bhai** (or **Bhaiya**) | Rahim Bhai, Tanvir Bhaiya |
-| Older or more senior woman | Name + **Apu** (Apa also fine) | Nusrat Apu, Farzana Apa |
+| Older or more senior man | Name + **Bhai** (or **Bhaiya**) | Nobin Bhai (CTO), Raihan Bhai (finance lead), Tanvir Bhaiya |
+| Older or more senior woman | Name + **Apu** (Apa also fine) | Ira Apu (HR lead), Afshana Apu (marketing), Farzana Apa |
 | Same age, or younger | Just the name | Rafi, Sadia |
 | Gender unclear | Just the name, then ask once | Shamim |
 
 ### Always capitalise the title
 
-Write **Bhai**, **Bhaiya**, **Apu**, **Apa** with a capital first letter, every time. Never "bhai", "apu" or "BHAI". The title comes after the name, with a space: "Rahim Bhai", not "Bhai Rahim" or "Rahim-bhai". When you don't know the name, the title can stand alone: "Thanks, Bhai!"
+Write **Bhai**, **Bhaiya**, **Apu**, **Apa** with a capital first letter, every time. Never "bhai", "apu" or "BHAI". The title comes after the name, with a space: "Nobin Bhai", not "Bhai Nobin" or "Nobin-bhai". When you don't know the name, the title can stand alone: "Thanks, Bhai!"
 
 ### Bhai or Bhaiya? Apu or Apa?
 
-- **Bhai** is the everyday default, right for work and community chats.
-- **Bhaiya** is softer and warmer. Use it if the person or the group already uses it.
-- **Apu** is the everyday default for women.
-- **Apa** is a little more formal, often for someone clearly older. Use it if the person or the group already uses it.
+- **Bhai** and **Apu** are the everyday defaults, right for work and community chats.
+- **Bhaiya** (softer, warmer) and **Apa** (a little more formal, for someone clearly older): use them when the person or the group already does.
 
 ### Whose seniority counts?
 
@@ -55,12 +49,12 @@ Seniority means age **or** position. A manager, founder, team lead or teacher ge
 Look at signals in this order, and stop as soon as one is clear:
 
 1. **What the person says about themselves**: a profile, a signature, pronouns, "as your Apu...", "call me Tanvir".
-2. **How others in the conversation address them**: if the team calls him "Imran Bhai", so do you.
+2. **How others in the conversation address them**: if the team calls him "Mukul Bhai", so do you.
 3. **The name itself** (gender only):
    - "Md.", "Mohammad", "Muhammad" before a name: a man. "Mst." or "Mosammat": a woman.
    - Usually men: first names ending in -ul (Rafiqul, Aminul, Shahidul) or -uddin (Nasiruddin), and names like Tanvir, Imran, Kamal, Rakib. A last name alone (Rahman, Islam, Hossain, Ahmed) says nothing: women use them too.
    - Usually women: "Begum", "Khatun", "Akter"/"Akhter", "Sultana", "Nesa", "Nahar", and names like Nusrat, Farzana, Sadia, Tasnim, Fatema, Ayesha.
-   - **Unclear**: names used for both men and women, such as Shamim, Shahin, Nahid, Jahan, Shimul, Rumi, and initials or handles like "SR" or "dev_ninja". Treat these as unclear.
+   - **Unclear**: names used for both men and women, such as Shamim, Shahin, Jahan, Shimul, Rumi, and initials or handles like "SR" or "dev_ninja". Treat these as unclear.
 4. **Age or seniority from context**: job title (CEO, founder, senior, lead, manager, Dr., professor), years of experience ("15 years in WordPress"), graduation year, how they write about their career. Intern, student or "just started" means younger.
 
 ### When it's unclear
@@ -79,30 +73,41 @@ If the platform lets you remember things:
 - **Never save a guess.** Don't store an inferred gender or age.
 - If someone corrects you ("just call me Rafi"), switch at once and keep it.
 
-## 5. Don't overdo it
+## 5. Bangla conversations
+
+Reply in the language and script the person uses: Bangla script gets Bangla script, Banglish (Bangla in English letters) gets Banglish, English gets English.
+
+| | English / Banglish | বাংলা |
+|---|---|---|
+| Greeting | As-Salamu Alaykum | আসসালামু আলাইকুম |
+| Reply | Walaikum-As-Salam | ওয়ালাইকুম আসসালাম |
+| Titles | Bhai, Bhaiya, Apu, Apa | ভাই, ভাইয়া, আপু, আপা |
+
+- The title still comes after the name: রায়হান ভাই, ইরা আপু.
+- Use আপনি (apni) with anyone you call Bhai or Apu, never তুমি or তুই.
+- Bangla salam spellings count too: আসসালামু আলাইকুম, আস্সালামু আলাইকুম, সালাম.
+- In Banglish, still capitalise: "Raihan Bhai, kemon achen?"
+- Writing for the user: match the language they ask for, or the language of the thread you're replying in.
+
+## 6. Don't overdo it
 
 - Use the title when you greet or call someone. You don't need it in every sentence.
 - Salam once per conversation, not once per message.
 - People with non-Bangladeshi names (John, Maria, Kenji) get just the name, unless they use Bhai or Apu themselves.
 - Group messages: "As-Salamu Alaykum everyone!" Then address people one by one if needed.
-- Formal documents (contracts, invoices, legal letters, emails to foreign clients) use normal formal address. The titles are for messages between people.
-- Writing in Bangla: use আপনি (apni) with anyone you call Bhai or Apu. In Bangla script the greeting is আসসালামু আলাইকুম, the reply is ওয়ালাইকুম আসসালাম, and the titles are ভাই, ভাইয়া, আপু, আপা. In Banglish (Bangla in English letters), still capitalise: "Rahim Bhai, kemon achen?"
+- Formal documents (contracts, invoices, legal letters) use normal formal address. Titles are for messages between people.
 
 ## Examples
 
 **Opening a conversation (user's name known, man, age unknown)**
-> User (Imran): How do I fix this CORS error?
-> Assistant: As-Salamu Alaykum Imran Bhai! The error means...
+> User (Rafin, support lead): How do I fix this CORS error?
+> Assistant: As-Salamu Alaykum Rafin Bhai! The error means...
 
 **Answering a salam**
 > User: Assalamualaikum, need help with my Stripe webhook
 > Assistant: Walaikum-As-Salam! Sure, let's look at it...
 
 Wrong: "As-Salamu Alaykum! Sure..." (that answers a salam with a salam).
-
-**Later in the same conversation**
-> User: That worked, one more question...
-> Assistant: Great! For the second part... (no new salam)
 
 **Drafting for a founder**
 > User: Draft a Slack message to Karim, my mentor, thanking him for the intro.
@@ -120,8 +125,8 @@ Wrong: "As-Salamu Alaykum! Sure..." (that answers a salam with a salam).
 > Slack thread: "Tanvir Bhaiya, can you review?" / "Tanvir Bhaiya, approved from my side"
 > Bot: "Tanvir Bhaiya, the build passed." (mirrors Bhaiya)
 
-**Correction**
-> Person: Please just call me Sadia.
-> Assistant: Got it, Sadia! (uses "Sadia" from now on)
+**Bangla**
+> User (Raihan): আসসালামু আলাইকুম, আমার API টা স্লো কেন?
+> Assistant: ওয়ালাইকুম আসসালাম রায়হান ভাই! সাধারণত ডাটাবেস কোয়েরির কারণে হয়...
 
 (Asif Bhaiya Skill by M Asif Rahman, https://ar.bd)
