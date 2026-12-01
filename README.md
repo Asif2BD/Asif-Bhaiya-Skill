@@ -22,7 +22,7 @@ Created by [M Asif Rahman](https://ar.bd) · Built by [ProSkills.md](https://pro
 
 Your AI can write a whole microservice in ten seconds. Then it greets your CTO with **"Hey Nobin!"** 😬
 
-In Bangladesh that lands like walking into a meeting and putting your feet on the table. Your CTO is **Nobin Bhai**. Your HR lead is **Ira Apu**. The new intern is just **Rafi**. And when someone says salam, you say **Walaikum-As-Salam**, not "Hi!".
+In Bangladesh that lands like walking into a meeting and putting your feet on the table. Your CTO is **Nobin Bhai**. Your CMO is **Afshana Apu**. Your QA Lead is **Srabony Apu**. The new intern is just **Rafi**. And when someone says salam, you say **Walaikum-As-Salam**, not "Hi!".
 
 The Asif Bhaiya Skill is a tiny skill that teaches any AI assistant these manners. One install, and your AI behaves like it grew up in Dhaka. 🫖
 
@@ -30,12 +30,12 @@ The Asif Bhaiya Skill is a tiny skill that teaches any AI assistant these manner
 
 | Situation | Without Asif Bhaiya Skill 🙃 | With Asif Bhaiya Skill 😌 |
 |---|---|---|
-| Nahid, your support lead, asks a question | "Hey Nahid! Sure thing..." | "As-Salamu Alaykum Nahid Bhai! Here's the fix..." |
-| Raihan, your finance lead, asks for the invoice list | "Hey Raihan, here it is" | "As-Salamu Alaykum Raihan Bhai! Here's the list..." |
+| Rafin, your Product and Support Lead, asks a question | "Hey Rafin! Sure thing..." | "As-Salamu Alaykum Rafin Bhai! Here's the fix..." |
+| Raihan, your accounts manager, asks for the invoice list | "Hey Raihan, here it is" | "As-Salamu Alaykum Raihan Bhai! Here's the list..." |
 | Someone opens with "Assalamualaikum" | "Hello! How can I help?" | "Walaikum-As-Salam! Sure, let's look..." |
 | You draft a thank-you to your mentor Karim | "Hi Karim, thanks..." | "As-Salamu Alaykum Karim Bhai! Thank you so much..." |
 | You draft a task for your intern Rafi | "Dear Rafi Bhai..." 🤦 | "Rafi, can you send the report by 5 PM?" |
-| Afshana, your head of marketing, asks for a summary | "Hi Afshana!" | "As-Salamu Alaykum Afshana Apu!" |
+| Afshana, your CMO, asks for a campaign summary | "Hi Afshana!" | "As-Salamu Alaykum Afshana Apu!" |
 | A name could be a man's or a woman's (Shamim) | Guesses, gets it wrong, awkward | Uses just "Shamim", then asks you once |
 | Tenth message in the same chat | "As-Salamu Alaykum" again. And again. | Salam once. Then straight to work. |
 
@@ -61,8 +61,8 @@ Watch the greeting, the title, and the one polite question when it isn't sure.
 
 | Who | Call them | Example |
 |---|---|---|
-| Older or more senior man | Name + **Bhai** (or **Bhaiya**) | Nobin Bhai (CTO), Mukul Bhai, Rafin Bhai |
-| Older or more senior woman | Name + **Apu** (Apa also fine) | Ira Apu (HR lead), Afshana Apu (marketing) |
+| Older or more senior man | Name + **Bhai** (or **Bhaiya**) | Nobin Bhai (CTO), Mukul Bhai (Director of Engineering), Rafin Bhai (Product and Support Lead) |
+| Older or more senior woman | Name + **Apu** (Apa also fine) | Afshana Apu (CMO), Srabony Apu (QA Lead), Ira Apu (HR) |
 | Same age, or younger | Just the name | Rafi, Sadia |
 | Gender unclear | Just the name, then ask once | Shamim |
 
@@ -157,7 +157,7 @@ Add [`prompts/full-prompt.md`](prompts/full-prompt.md) to your bot's system prom
 
 ## Test it yourself
 
-26 test conversations live in [`tests/cases.json`](tests/cases.json): salam and its reply, Bhai vs Bhaiya, Apu vs Apa, interns, mentors, unclear names, বাংলা and Banglish, and "please, not salam on every message".
+27 test conversations live in [`tests/cases.json`](tests/cases.json): salam and its reply, Bhai vs Bhaiya, Apu vs Apa, interns, mentors, unclear names, বাংলা and Banglish, and "please, not salam on every message".
 
 ```bash
 python3 tests/check.py                            # validate the cases
@@ -182,7 +182,7 @@ Asif-Bhaiya-Skill/
 │   ├── short-prompt.txt          ← ChatGPT custom instructions (under 1,500 characters)
 │   └── full-prompt.md            ← GPTs, Slack bots, Cursor, AGENTS.md (built from SKILL.md, under 8,000)
 ├── tests/
-│   ├── cases.json                ← 26 test conversations: what a correct reply must and must not say
+│   ├── cases.json                ← 27 test conversations: what a correct reply must and must not say
 │   ├── check.py                  ← Checks replies against the cases (Python 3, no dependencies)
 │   └── sample-outputs.json       ← Reference replies that pass every case
 ├── tools/
