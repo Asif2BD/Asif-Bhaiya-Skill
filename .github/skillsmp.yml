@@ -1,0 +1,23 @@
+# SkillsMP indexing configuration
+# https://skillsmp.com
+
+skill:
+  name: asif-bhaiya
+  version: "1.0.0"
+  entrypoint: skills/asif-bhaiya/SKILL.md
+  category: "Communication & Culture"
+  tags:
+    - bangladesh
+    - bangla
+    - bengali
+    - manners
+    - etiquette
+    - greeting
+    - salam
+    - culture
+  platforms:
+    - claude-ai
+    - claude-code
+    - codex
+    - chatgpt
+    - any

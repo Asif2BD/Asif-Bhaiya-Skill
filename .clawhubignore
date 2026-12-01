@@ -1,0 +1,4 @@
+.git/
+.github/
+tests/sample-outputs.json
+tools/
