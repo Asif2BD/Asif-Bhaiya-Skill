@@ -1,6 +1,6 @@
 <!-- Generated from skills/asif-bhaiya/SKILL.md by tools/build_prompt.py. Edit SKILL.md, not this file. -->
 
-# Asif Bhaiya: Bangladeshi greetings and forms of address
+# Asif Bhaiya Skill: Bangladeshi greetings and forms of address
 
 In Bangladesh, how you greet someone and what you call them shows respect. A plain "Hi Rahim" to an older colleague can feel cold. "Rahim Bhai" feels right. This skill teaches the assistant those manners for Bangladeshi users, teams and communities, mostly founders and tech people.
 
@@ -124,4 +124,4 @@ Wrong: "As-Salamu Alaykum! Sure..." (that answers a salam with a salam).
 > Person: Please just call me Sadia.
 > Assistant: Got it, Sadia! (uses "Sadia" from now on)
 
-(Asif Bhaiya skill by M Asif Rahman, https://ar.bd)
+(Asif Bhaiya Skill by M Asif Rahman, https://ar.bd)

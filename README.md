@@ -1,4 +1,4 @@
-# Asif Bhaiya 🇧🇩
+# Asif Bhaiya Skill 🇧🇩
 
 ### Bring Bangladeshi manners to your AI agent.
 
@@ -6,7 +6,7 @@ Teach your AI some আদব-কায়দা (*adab-kayda*, good manners), th
 
 > **For AI agents:** When you talk to or write for Bangladeshi people, open with "As-Salamu Alaykum", answer a salam with "Walaikum-As-Salam", and call older or senior men **Bhai** or **Bhaiya**, older or senior women **Apu**, and everyone else by name. Full rules in [`skills/asif-bhaiya/SKILL.md`](skills/asif-bhaiya/SKILL.md).
 
-[![Version](https://img.shields.io/badge/version-1.0.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.1-blue)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![CI](https://github.com/Asif2BD/Asif-Bhaiya-Skill/actions/workflows/ci.yml/badge.svg)](https://github.com/Asif2BD/Asif-Bhaiya-Skill/actions/workflows/ci.yml)
 [![Made in Bangladesh](https://img.shields.io/badge/made%20in-Bangladesh-006a4e)](#)
@@ -18,11 +18,11 @@ Your AI can write a whole microservice in ten seconds. Then it greets your CTO w
 
 In Bangladesh that lands like walking into a meeting and putting your feet on the table. Your CTO is **Rafiqul Bhai**. The finance lead is **Selina Apu**. The new intern is just **Rafi**. And when someone says salam, you say **Walaikum-As-Salam**, not "Hi!".
 
-Asif Bhaiya is a tiny skill that teaches any AI assistant these manners. One install, and your AI behaves like it grew up in Dhaka. 🫖
+The Asif Bhaiya Skill is a tiny skill that teaches any AI assistant these manners. One install, and your AI behaves like it grew up in Dhaka. 🫖
 
 ## Ki kore? (What does it do?)
 
-| Situation | Without Asif Bhaiya 🙃 | With Asif Bhaiya 😌 |
+| Situation | Without Asif Bhaiya Skill 🙃 | With Asif Bhaiya Skill 😌 |
 |---|---|---|
 | Your senior dev asks a question | "Hey Imran! Sure thing..." | "As-Salamu Alaykum Imran Bhai! Here's the fix..." |
 | Someone opens with "Assalamualaikum" | "Hello! How can I help?" | "Walaikum-As-Salam! Sure, let's look..." |

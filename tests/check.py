@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check assistant replies against the Asif Bhaiya test conversations.
+"""Check assistant replies against the Asif Bhaiya Skill test conversations.
 
     python3 tests/check.py                          # validate tests/cases.json only
     python3 tests/check.py tests/sample-outputs.json

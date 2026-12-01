@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.1 — 2026-12-01
+
+### Changed
+- The skill's display name is now "Asif Bhaiya Skill" everywhere it is named. The slug stays `asif-bhaiya`.
+
 ## v1.0.0 — 2026-12-01
 
 First public release.

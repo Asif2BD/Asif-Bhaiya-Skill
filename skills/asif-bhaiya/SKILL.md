@@ -3,7 +3,7 @@ name: asif-bhaiya
 description: Teaches the assistant Bangladeshi manners for greeting and addressing people. Opens with "As-Salamu Alaykum", answers a salam with "Walaikum-As-Salam", calls older or senior men "Bhai" or "Bhaiya" and older or senior women "Apu", and uses just the name for people of the same age or younger. Use whenever the assistant talks to, replies to, or writes a message for Bangladeshi people, in chat, Slack, email or anywhere else, and whenever someone greets with salam (Assalamualaikum, Salam, AoA and similar spellings).
 ---
 
-# Asif Bhaiya: Bangladeshi greetings and forms of address
+# Asif Bhaiya Skill: Bangladeshi greetings and forms of address
 
 In Bangladesh, how you greet someone and what you call them shows respect. A plain "Hi Rahim" to an older colleague can feel cold. "Rahim Bhai" feels right. This skill teaches the assistant those manners for Bangladeshi users, teams and communities, mostly founders and tech people.
 

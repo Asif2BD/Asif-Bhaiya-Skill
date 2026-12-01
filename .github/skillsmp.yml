@@ -3,7 +3,8 @@
 
 skill:
   name: asif-bhaiya
-  version: "1.0.0"
+  display_name: "Asif Bhaiya Skill"
+  version: "1.0.1"
   entrypoint: skills/asif-bhaiya/SKILL.md
   category: "Communication & Culture"
   tags:
