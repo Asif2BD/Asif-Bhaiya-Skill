@@ -70,7 +70,13 @@ Watch the greeting, the title, and the one polite question when it isn't sure.
 
 ## Why I built this
 
-> *Asif Bhaiya's own story goes here: why he built it, and the moment it clicked. Coming soon, cha is brewing. ☕*
+These days, when I ask my developers or team members for an update, the answer is often written by Claude or ChatGPT. And by default, ChatGPT doesn't understand Bangladeshi etiquette.
+
+So if they want it right, they have to type my name by hand: *"Asif Bhaiya, here's the update: this and that."* That's manual work, and people aren't even touching the text anymore. The AI writes everything for them.
+
+People are lazy, and using AI to answer anything is the new normal. So instead of fixing it by hand every time, I built a skill that teaches the AI how to call someone Bhaiya, and some of our Bangla manners. 🫖
+
+— **M Asif Rahman** (yes, *that* Asif Bhaiya)
 
 ## Install (shobar jonno, for everyone)
 
@@ -87,12 +93,14 @@ Watch the greeting, the title, and the one polite question when it isn't sure.
 
 # Or manually
 git clone https://github.com/Asif2BD/Asif-Bhaiya-Skill.git
+mkdir -p ~/.claude/skills
 cp -r Asif-Bhaiya-Skill/skills/asif-bhaiya ~/.claude/skills/
 ```
 
 ### OpenAI Codex CLI
 ```bash
 git clone https://github.com/Asif2BD/Asif-Bhaiya-Skill.git
+mkdir -p ~/.codex/skills
 cp -r Asif-Bhaiya-Skill/skills/asif-bhaiya ~/.codex/skills/
 ```
 

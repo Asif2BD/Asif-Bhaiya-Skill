@@ -13,3 +13,4 @@ First public release.
 - Memory rule: save only confirmed titles, never guesses.
 - `prompts/short-prompt.txt` (fits ChatGPT custom instructions) and `prompts/full-prompt.md` (GPTs, Slack bots, Cursor, AGENTS.md), built from SKILL.md.
 - 21 test conversations with a dependency-free checker, and CI.
+- README with the story of why the skill exists, install steps for every platform, and a mini Bangla dictionary.

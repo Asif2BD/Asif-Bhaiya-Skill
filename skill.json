@@ -29,8 +29,8 @@
   },
   "install": {
     "claude_code_plugin": "/plugin marketplace add Asif2BD/Asif-Bhaiya-Skill",
-    "claude_code_manual": "cp -r skills/asif-bhaiya ~/.claude/skills/",
-    "codex": "cp -r skills/asif-bhaiya ~/.codex/skills/",
+    "claude_code_manual": "mkdir -p ~/.claude/skills && cp -r skills/asif-bhaiya ~/.claude/skills/",
+    "codex": "mkdir -p ~/.codex/skills && cp -r skills/asif-bhaiya ~/.codex/skills/",
     "manual": "git clone https://github.com/Asif2BD/Asif-Bhaiya-Skill.git"
   },
   "publishedAt": "2026-12-01",
