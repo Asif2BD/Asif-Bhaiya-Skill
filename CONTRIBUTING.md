@@ -33,7 +33,13 @@
    python3 tests/check.py tests/sample-outputs.json
    ```
 
-6. Add a line to `CHANGELOG.md` and open a pull request against `main`. Say which test case shows the problem and the fix.
+6. Add a line under **Unreleased** in `CHANGELOG.md` that credits you and your pull request:
+
+   ```
+   - Fix Apa for older women in drafts. ([#12](https://github.com/Asif2BD/Asif-Bhaiya-Skill/pull/12) by @your-handle)
+   ```
+
+7. Open a pull request against `main`. Say which test case shows the problem and the fix. The maintainer is asked to review every pull request automatically.
 
 CI runs the same checks on every pull request.
 

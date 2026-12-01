@@ -1,6 +1,6 @@
 # Asif Bhaiya Skill
 
-[![Version](https://img.shields.io/badge/version-1.0.2-brightgreen.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.0-brightgreen.svg)](CHANGELOG.md)
 [![ProSkills](https://img.shields.io/badge/ProSkills-md-blueviolet)](https://proskills.md)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Platforms](https://img.shields.io/badge/platforms-Claude%20%7C%20ChatGPT%20%7C%20Slack%20%7C%20Cursor%20%7C%20Codex-lightgrey)](#install)
@@ -154,24 +154,33 @@ This skill gets better with every Bangladeshi who uses it. Did your AI call your
 - [Report it](https://github.com/Asif2BD/Asif-Bhaiya-Skill/issues/new/choose) with the "Wrong greeting or title" template.
 - Or fix it yourself: add a test case and open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## What's inside
+## Repo layout
 
 ```
 Asif-Bhaiya-Skill/
-├── skills/asif-bhaiya/SKILL.md   ← The skill (Claude, Claude Code, Codex, OpenClaw)
+├── skills/asif-bhaiya/SKILL.md   ← The skill itself. This is what Claude, Claude Code, Codex and OpenClaw load.
 ├── prompts/
-│   ├── short-prompt.txt          ← ChatGPT custom instructions (under 1,500 chars)
-│   └── full-prompt.md            ← GPTs, Slack bots, Cursor, AGENTS.md (built from SKILL.md)
+│   ├── short-prompt.txt          ← ChatGPT custom instructions (under 1,500 characters)
+│   └── full-prompt.md            ← GPTs, Slack bots, Cursor, AGENTS.md (built from SKILL.md, under 8,000)
 ├── tests/
-│   ├── cases.json                ← 26 test conversations
-│   ├── check.py                  ← Checker, no dependencies
+│   ├── cases.json                ← 26 test conversations: what a correct reply must and must not say
+│   ├── check.py                  ← Checks replies against the cases (Python 3, no dependencies)
 │   └── sample-outputs.json       ← Reference replies that pass every case
-├── tools/                        ← Build and format checks used by CI
-├── .claude-plugin/               ← Claude Code plugin marketplace files
-└── skill.json                    ← Skill metadata
+├── tools/
+│   ├── build_prompt.py           ← Rebuilds prompts/full-prompt.md from SKILL.md
+│   └── check_skill.py            ← Checks SKILL.md follows the Agent Skills format
+├── .claude-plugin/               ← Lets Claude Code install it with /plugin marketplace add
+├── .github/
+│   ├── workflows/ci.yml          ← Runs the checks and tests on every pull request
+│   ├── CODEOWNERS                ← Every pull request asks the maintainer for review
+│   └── ISSUE_TEMPLATE/, PULL_REQUEST_TEMPLATE.md
+├── skill.json                    ← Name, version, author and tags for skill directories
+├── CHANGELOG.md                  ← Every change, with who made it
+├── CONTRIBUTING.md
+└── LICENSE                       ← MIT
 ```
 
-The skill is instructions only. No network calls, no code runs when your AI uses it.
+The skill is instructions only: no network calls, no keys, and no code runs when your AI uses it. The Python files are checks for contributors and CI.
 
 ## Author
 
