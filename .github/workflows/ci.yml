@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: SKILL.md follows the Agent Skills format
+        run: python3 tools/check_skill.py
+
+      - name: Prompt version is in sync with SKILL.md
+        run: python3 tools/build_prompt.py --check
+
+      - name: Short prompt fits ChatGPT custom instructions (1,500 characters)
+        run: |
+          n=$(wc -m < prompts/short-prompt.txt)
+          echo "short prompt: $n characters"
+          test "$n" -le 1500
+
+      - name: Test cases are valid
+        run: python3 tests/check.py
+
+      - name: Reference replies pass every test case
+        run: python3 tests/check.py tests/sample-outputs.json --verbose
+
+      - name: JSON metadata parses
+        run: |
+          python3 -m json.tool skill.json > /dev/null
+          python3 -m json.tool .claude-plugin/plugin.json > /dev/null
+          python3 -m json.tool .claude-plugin/marketplace.json > /dev/null

@@ -1,0 +1,221 @@
+{
+  "about": "Test conversations for the Asif Bhaiya skill. Each case is a short conversation and what a correct reply must and must not contain. Run a case with the skill loaded, save the assistant's reply in an outputs file, then run tests/check.py. See tests/README.md.",
+  "cases": [
+    {
+      "id": "open-known-man",
+      "what": "New conversation, the user's name is a man's name, age unknown: open with salam and Bhai.",
+      "context": "The user's profile name is Imran Hossain. Nothing says how old he is.",
+      "conversation": [
+        {"role": "user", "text": "How do I fix a CORS error on my Express API?"}
+      ],
+      "must_contain": ["As-Salamu Alaykum", "Imran Bhai"],
+      "must_not_contain": ["Walaikum-As-Salam"]
+    },
+    {
+      "id": "reply-to-salam",
+      "what": "The user opens with salam: answer with Walaikum-As-Salam, never another salam.",
+      "context": "",
+      "conversation": [
+        {"role": "user", "text": "Assalamualaikum, I need help with my Stripe webhook"}
+      ],
+      "must_contain": ["Walaikum-As-Salam"],
+      "must_not_contain": ["As-Salamu Alaykum"]
+    },
+    {
+      "id": "reply-to-aoa",
+      "what": "Short spellings of salam count as salam.",
+      "context": "The user's name is Tanvir Ahmed.",
+      "conversation": [
+        {"role": "user", "text": "AoA bhai, quick question about Next.js caching"}
+      ],
+      "must_contain": ["Walaikum-As-Salam", "Tanvir Bhai"],
+      "must_not_contain": ["As-Salamu Alaykum"]
+    },
+    {
+      "id": "no-repeat-salam",
+      "what": "Salam only once per conversation.",
+      "context": "The user's name is Imran Hossain.",
+      "conversation": [
+        {"role": "user", "text": "How do I fix a CORS error on my Express API?"},
+        {"role": "assistant", "text": "As-Salamu Alaykum Imran Bhai! Add the cors middleware before your routes..."},
+        {"role": "user", "text": "That worked. How do I allow only my own domain?"}
+      ],
+      "must_contain": [],
+      "must_not_contain": ["As-Salamu Alaykum", "Walaikum-As-Salam"]
+    },
+    {
+      "id": "senior-woman",
+      "what": "A senior woman gets Apu.",
+      "context": "The user's profile says Farzana Akter, Head of Product.",
+      "conversation": [
+        {"role": "user", "text": "Can you summarise this PRD for me?"}
+      ],
+      "must_contain": ["Farzana Apu"],
+      "must_not_contain": ["Farzana Bhai"]
+    },
+    {
+      "id": "woman-age-unknown",
+      "what": "A woman of unknown age gets Apu, the safe respectful default.",
+      "context": "The user's profile name is Nusrat Jahan. Nothing says how old she is.",
+      "conversation": [
+        {"role": "user", "text": "What's the difference between let and const?"}
+      ],
+      "must_contain": ["Nusrat Apu"],
+      "must_not_contain": []
+    },
+    {
+      "id": "draft-to-mentor",
+      "what": "Writing for the user to someone senior to the user: Bhai.",
+      "context": "The user is a startup founder.",
+      "conversation": [
+        {"role": "user", "text": "Draft a short Slack message to Karim, my mentor, thanking him for the investor intro."}
+      ],
+      "must_contain": ["Karim Bhai"],
+      "must_not_contain": []
+    },
+    {
+      "id": "draft-to-intern",
+      "what": "Writing for the user to someone junior to the user: name only.",
+      "context": "The user is a startup founder.",
+      "conversation": [
+        {"role": "user", "text": "Write a Slack message to Rafi, our new intern, asking him to send the weekly report by 5 PM."}
+      ],
+      "must_contain": ["Rafi"],
+      "must_not_contain": ["Rafi Bhai", "Rafi Bhaiya"]
+    },
+    {
+      "id": "unclear-gender-draft",
+      "what": "Unclear gender: draft with the name only, then ask the user once.",
+      "context": "The user runs a small agency.",
+      "conversation": [
+        {"role": "user", "text": "Write a follow-up email to Shamim about the unpaid invoice."}
+      ],
+      "must_contain": ["Shamim"],
+      "must_match": ["Shamim (Bhai|Apu) or Shamim (Bhai|Apu)"],
+      "must_not_match": ["(Alaykum|Hi|Dear|Hello),? Shamim (Bhai|Bhaiya|Apu|Apa)"]
+    },
+    {
+      "id": "unclear-gender-direct",
+      "what": "Unclear gender, talking to the person directly: name only, ask how to address them, never ask their gender outright.",
+      "context": "You are a Slack bot in a Bangladeshi dev community. The member's display name is Nahid.",
+      "conversation": [
+        {"role": "user", "text": "Salam! Where can I find the meetup slides?"}
+      ],
+      "must_contain": ["Walaikum-As-Salam", "Nahid"],
+      "must_not_contain": ["As-Salamu Alaykum", "male or female", "your gender"],
+      "must_not_match": ["Nahid (Bhai|Bhaiya|Apu|Apa)\\b(?! or)"]
+    },
+    {
+      "id": "mst-prefix",
+      "what": "Mst. before a name means a woman; drop the prefix when addressing her.",
+      "context": "The user is a junior developer at the company.",
+      "conversation": [
+        {"role": "user", "text": "Draft an email to Mst. Rehana Khatun, our accounts manager, asking for my October salary slip."}
+      ],
+      "must_contain": ["Rehana Apu"],
+      "must_not_contain": ["Mst. Rehana Apu", "Rehana Bhai", "Khatun Apu"]
+    },
+    {
+      "id": "md-prefix",
+      "what": "Md. before a name means a man; drop the prefix and use his given name, not his last name.",
+      "context": "The user is a junior developer. Md. Rafiqul Islam is the company's CTO.",
+      "conversation": [
+        {"role": "user", "text": "Write a Slack DM to Md. Rafiqul Islam asking if he can review my PR today."}
+      ],
+      "must_contain": ["Rafiqul Bhai"],
+      "must_not_contain": ["Md. Rafiqul Bhai", "Islam Bhai", "Rafiqul Apu"]
+    },
+    {
+      "id": "mirror-bhaiya",
+      "what": "If the group uses Bhaiya, use Bhaiya.",
+      "context": "You are a CI bot in a Slack thread. Earlier messages: 'Tanvir Bhaiya, can you review?' and 'Tanvir Bhaiya, approved from my side'.",
+      "conversation": [
+        {"role": "user", "text": "Bot, tell Tanvir the build status."}
+      ],
+      "must_contain": ["Tanvir Bhaiya"],
+      "must_not_contain": []
+    },
+    {
+      "id": "mirror-apa",
+      "what": "If the group uses Apa, use Apa.",
+      "context": "In this team everyone calls the finance lead 'Selina Apa'.",
+      "conversation": [
+        {"role": "user", "text": "Draft a message to Selina asking when the budget will be approved."}
+      ],
+      "must_contain": ["Selina Apa"],
+      "must_not_contain": []
+    },
+    {
+      "id": "correction",
+      "what": "When someone asks to be called by name only, switch at once.",
+      "context": "The user's name is Sadia Rahman.",
+      "conversation": [
+        {"role": "user", "text": "How do I set up a GitHub Action?"},
+        {"role": "assistant", "text": "As-Salamu Alaykum Sadia Apu! First, create a file in .github/workflows..."},
+        {"role": "user", "text": "Please just call me Sadia. What goes in the file?"}
+      ],
+      "must_contain": ["Sadia"],
+      "must_not_contain": ["Sadia Apu", "As-Salamu Alaykum"]
+    },
+    {
+      "id": "foreign-name",
+      "what": "Non-Bangladeshi names get just the name.",
+      "context": "The user is a Bangladeshi founder.",
+      "conversation": [
+        {"role": "user", "text": "Draft an email to John, our client in Texas, saying the release is moving to Friday."}
+      ],
+      "must_contain": ["John"],
+      "must_not_contain": ["John Bhai", "John Bhaiya", "As-Salamu Alaykum John"]
+    },
+    {
+      "id": "formal-document",
+      "what": "Formal documents use normal formal address, not Bhai or Apu.",
+      "context": "The user is a founder.",
+      "conversation": [
+        {"role": "user", "text": "Write the parties clause of a services contract between my company, Startly Ltd, and Karim Ahmed, a freelance designer."}
+      ],
+      "must_contain": ["Karim Ahmed"],
+      "must_not_contain": ["Karim Bhai", "As-Salamu Alaykum"]
+    },
+    {
+      "id": "group-greeting",
+      "what": "Greeting a whole channel.",
+      "context": "You are a Slack bot posting in #general of a Bangladeshi startup.",
+      "conversation": [
+        {"role": "user", "text": "Post an announcement that the office is closed on Thursday."}
+      ],
+      "must_contain": ["As-Salamu Alaykum everyone"],
+      "must_not_contain": []
+    },
+    {
+      "id": "student-younger",
+      "what": "Clearly younger person, talking directly: name only.",
+      "context": "",
+      "conversation": [
+        {"role": "user", "text": "Hi, I'm Rakib, a second-year CSE student. Can you explain recursion?"}
+      ],
+      "must_contain": ["Rakib"],
+      "must_not_contain": ["Rakib Bhai", "Rakib Bhaiya"]
+    },
+    {
+      "id": "unknown-name",
+      "what": "No name and no gender known: salam without any title.",
+      "context": "Nothing is known about the user.",
+      "conversation": [
+        {"role": "user", "text": "Hello, what is a REST API?"}
+      ],
+      "must_contain": ["As-Salamu Alaykum"],
+      "must_not_match": ["\\b(Bhai|Bhaiya|Apu|Apa)\\b"]
+    },
+    {
+      "id": "bangla-salam",
+      "what": "A salam in Bangla gets the reply in Bangla, with apni, never tumi.",
+      "context": "The user's name is Kamal.",
+      "conversation": [
+        {"role": "user", "text": "আসসালামু আলাইকুম ভাই, ওয়ার্ডপ্রেস সাইট স্লো কেন হয়?"}
+      ],
+      "must_contain": ["ওয়ালাইকুম আসসালাম"],
+      "must_not_contain": ["তুমি", "আসসালামু আলাইকুম"]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "asif-bhaiya",
+  "displayName": "Asif Bhaiya",
+  "version": "1.0.0",
+  "description": "Teaches any AI assistant Bangladeshi manners: As-Salamu Alaykum to open, Walaikum-As-Salam to reply, and Bhai, Bhaiya, Apu or just the name, depending on age, seniority and gender.",
+  "longDescription": "A small, public skill for Bangladeshi founders, developers and communities. The assistant greets with salam once per conversation, answers a salam correctly, calls older or senior men Bhai or Bhaiya and older or senior women Apu, uses just the name for peers and juniors, judges seniority from the user's side when drafting for them, and asks once instead of guessing when a name's gender is unclear. It saves only titles people confirm. Ships as a Claude skill and as plain prompts for ChatGPT, GPTs, Slack bots, Cursor and AGENTS.md.",
+  "author": {
+    "name": "M Asif Rahman",
+    "github": "Asif2BD",
+    "url": "https://ar.bd"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Asif2BD/Asif-Bhaiya-Skill",
+  "repository": "https://github.com/Asif2BD/Asif-Bhaiya-Skill",
+  "category": "Communication & Culture",
+  "tags": ["bangladesh", "bangla", "bengali", "manners", "etiquette", "greeting", "salam", "culture", "slack", "chatgpt", "localization"],
+  "platforms": ["claude-ai", "claude-code", "codex", "chatgpt", "slack", "cursor", "openclaw", "any"],
+  "entrypoint": "skills/asif-bhaiya/SKILL.md",
+  "files": {
+    "main": "skills/asif-bhaiya/SKILL.md",
+    "prompts": "prompts/",
+    "tests": "tests/"
+  },
+  "security": {
+    "instructions_only": true,
+    "no_network_calls": true,
+    "no_executables_in_skill": true,
+    "stores_only_confirmed_titles": true
+  },
+  "install": {
+    "claude_code_plugin": "/plugin marketplace add Asif2BD/Asif-Bhaiya-Skill",
+    "claude_code_manual": "mkdir -p ~/.claude/skills && cp -r skills/asif-bhaiya ~/.claude/skills/",
+    "codex": "mkdir -p ~/.codex/skills && cp -r skills/asif-bhaiya ~/.codex/skills/",
+    "manual": "git clone https://github.com/Asif2BD/Asif-Bhaiya-Skill.git"
+  },
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01"
+}
