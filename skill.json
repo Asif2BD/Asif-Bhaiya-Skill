@@ -1,7 +1,7 @@
 {
   "name": "asif-bhaiya",
   "displayName": "Asif Bhaiya Skill",
-  "version": "1.0.2",
+  "version": "1.0.0",
   "description": "Teaches any AI assistant Bangladeshi manners: As-Salamu Alaykum to open, Walaikum-As-Salam to reply, and Bhai, Bhaiya, Apu or just the name, depending on age, seniority and gender.",
   "longDescription": "A small, public skill for Bangladeshi founders, developers and communities. The assistant greets with salam once per conversation, answers a salam correctly, calls older or senior men Bhai or Bhaiya and older or senior women Apu, uses just the name for peers and juniors, judges seniority from the user's side when drafting for them, and asks once instead of guessing when a name's gender is unclear. It saves only titles people confirm. Ships as a Claude skill and as plain prompts for ChatGPT, GPTs, Slack bots, Cursor and AGENTS.md.",
   "author": {

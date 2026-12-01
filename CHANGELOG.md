@@ -1,32 +1,23 @@
 # Changelog
 
-## v1.0.2 — 2026-12-01
+All notable changes to the Asif Bhaiya Skill are listed here.
 
-### Changed
-- Examples now use a real Bangladeshi office: Nobin Bhai and Mukul Bhai (CTO), Nahid Bhai and Rafin Bhai (support lead), Ira Apu (HR lead), Raihan Bhai (finance lead), Afshana Apu (marketing).
-- README header now follows the house style of the other skills: version, ProSkills and license badges, and "Created by [M Asif Rahman](https://ar.bd) · Built by ProSkills.md". The "Why I built this" story has more Bangla.
-- Bangla in the README and contributing guide is now in Bangla script (ভুল দেখলে বলবেন, কেন বানালাম?, ধন্যবাদ) instead of romanized spellings.
+Each entry credits who made it and links the pull request, like this:
+`- What changed. ([#12](https://github.com/Asif2BD/Asif-Bhaiya-Skill/pull/12) by @github-handle)`
 
-### Added
-- A Bangla conversations section: the skill replies in the language and script the person uses (বাংলা, Banglish or English), with Bangla salam, titles after the name (রায়হান ভাই, ইরা আপু) and আপনি.
-- Five new test conversations (finance lead, HR lead, Bangla opening, Bangla draft, Banglish salam), 26 in total.
+The maintainer's entries credit [M Asif Rahman](https://ar.bd).
 
-## v1.0.1 — 2026-12-01
+## Unreleased
 
-### Changed
-- The skill's display name is now "Asif Bhaiya Skill" everywhere it is named. The slug stays `asif-bhaiya`.
+_Nothing yet._
 
-## v1.0.0 — 2026-12-01
+## 1.0.0 — 2026-12-01
 
-First public release.
+First public release, by [M Asif Rahman](https://ar.bd).
 
-### Added
-- `skills/asif-bhaiya/SKILL.md`: the Claude skill (Agent Skills format).
-- Greeting rules: "As-Salamu Alaykum" once to open a conversation, "Walaikum-As-Salam" to answer a salam, with meanings and the common mistakes.
-- Forms of address: Bhai / Bhaiya for older or senior men, Apu / Apa for older or senior women, just the name for peers and juniors. Titles always capitalised and placed after the name.
-- Seniority from the right side: the assistant's own polite-junior stance when it speaks for itself, the user's side when it drafts for them.
-- Gender and age signals, in order, with a name-only fallback and one quick question when gender is unclear.
-- Memory rule: save only confirmed titles, never guesses.
-- `prompts/short-prompt.txt` (fits ChatGPT custom instructions) and `prompts/full-prompt.md` (GPTs, Slack bots, Cursor, AGENTS.md), built from SKILL.md.
-- 21 test conversations with a dependency-free checker, and CI.
-- README with the story of why the skill exists, install steps for every platform, and a mini Bangla dictionary.
+- **The skill** (`skills/asif-bhaiya/SKILL.md`): opens with "As-Salamu Alaykum", answers a salam with "Walaikum-As-Salam", calls older or senior men Bhai or Bhaiya and older or senior women Apu or Apa, and uses just the name for peers and juniors. Titles are always capitalised and come after the name.
+- **Seniority from the right side:** polite-junior stance when the AI speaks for itself; the user's side when it drafts for them.
+- **No guessing:** unclear names get the name alone and one quick question. Only confirmed titles are remembered.
+- **Bangla:** replies in বাংলা, Banglish or English to match the person, with Bangla salam, titles after the name (রায়হান ভাই, ইরা আপু) and আপনি.
+- **Works everywhere:** Claude and Claude Code (skill and plugin), Codex, ChatGPT custom instructions and GPTs, Slack bots, Cursor and AGENTS.md (`prompts/`).
+- **Tests:** 26 test conversations with a dependency-free checker, run in CI on every pull request.
