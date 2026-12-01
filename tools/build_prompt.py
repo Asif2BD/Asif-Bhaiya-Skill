@@ -21,7 +21,7 @@ HEADER = (
     "<!-- Generated from skills/asif-bhaiya/SKILL.md by tools/build_prompt.py. "
     "Edit SKILL.md, not this file. -->\n"
 )
-FOOTER = "\n(Asif Bhaiya skill by M Asif Rahman, https://ar.bd)\n"
+FOOTER = "\n(Asif Bhaiya Skill by M Asif Rahman, https://ar.bd)\n"
 
 
 def build() -> str:

@@ -1,4 +1,4 @@
-# Contributing to Asif Bhaiya
+# Contributing to the Asif Bhaiya Skill
 
 Shagotom (welcome)! This skill is for the whole community, so if your AI called your boss "bro" or answered your salam with another salam, we want to hear about it.
 

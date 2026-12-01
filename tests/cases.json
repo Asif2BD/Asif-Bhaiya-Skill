@@ -1,5 +1,5 @@
 {
-  "about": "Test conversations for the Asif Bhaiya skill. Each case is a short conversation and what a correct reply must and must not contain. Run a case with the skill loaded, save the assistant's reply in an outputs file, then run tests/check.py. See tests/README.md.",
+  "about": "Test conversations for the Asif Bhaiya Skill. Each case is a short conversation and what a correct reply must and must not contain. Run a case with the skill loaded, save the assistant's reply in an outputs file, then run tests/check.py. See tests/README.md.",
   "cases": [
     {
       "id": "open-known-man",
