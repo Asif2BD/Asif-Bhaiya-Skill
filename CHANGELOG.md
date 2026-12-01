@@ -9,7 +9,7 @@ The maintainer's entries credit [M Asif Rahman](https://ar.bd).
 
 ## Unreleased
 
-_Nothing yet._
+- README shows platforms as a compact row of logos, and each platform's install steps fold away until opened. ([#10](https://github.com/Asif2BD/Asif-Bhaiya-Skill/pull/10) by [M Asif Rahman](https://ar.bd))
 
 ## 1.0.0 — 2026-12-01
 
