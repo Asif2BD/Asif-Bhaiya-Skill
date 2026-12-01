@@ -98,6 +98,19 @@ Open the [Asif Bhaiya Skill on ProSkills](https://proskills.md/skills/communicat
 </details>
 
 <details>
+<summary><b>Any AI that can browse the web</b> (one line, no install)</summary>
+
+Paste this into ChatGPT, Claude, Gemini or any assistant with web access:
+
+```text
+Adopt and use this skill - https://proskills.md/skills/communication/asif-bhaiya-skill
+```
+
+The listing page carries the full skill, so the AI reads the rules and follows them for the rest of the chat.
+
+</details>
+
+<details>
 <summary><b>Claude</b> (web and desktop)</summary>
 
 Zip the `skills/asif-bhaiya` folder and upload it as a skill in your Claude settings.
